@@ -1,0 +1,6 @@
+# ── Local dev secrets (wrangler dev reads this automatically) ──
+# For production, use:  wrangler secret put API_KEY
+
+API_KEY=change-me-to-a-random-string
+GITHUB_TOKEN=ghp_your_personal_access_token
+GITHUB_REPO_MAP={"unicent":"JoshuaMGoth/unicent","centienc":"JoshuaMGoth/centienc"}

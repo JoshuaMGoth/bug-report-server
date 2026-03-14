@@ -1,0 +1,9 @@
+name = "bug-report-server"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+# ── Environment variables (set via `wrangler secret put`) ──
+# API_KEY           — shared secret clients include in the X-API-Key header
+# GITHUB_TOKEN      — personal access token with repo:issues scope
+# GITHUB_REPO_MAP   — JSON object mapping software names to GitHub repos
+#                     e.g. {"unicent":"JoshuaMGoth/unicent","centienc":"JoshuaMGoth/centienc"}
